@@ -1,0 +1,406 @@
+{
+	"admin": {
+		"label": "Dashboard Admin",
+		"labels": {
+			"watchlists": "Liste di Monitoraggio",
+			"limits": "Limiti API REST",
+			"vt-api": "API VirusTotal",
+			"smtp": "Server SMTP",
+			"smtp-host": "Host",
+			"smtp-pass": "Password",
+			"smtp-port": "Porta",
+			"smtp-user": "Username",
+			"smtp-from": "Mittente",
+			"smtp-test": "Test Email",
+			"rpd": "Richieste al Giorno",
+			"rpm": "Richieste al Minuto",
+			"spu": "URL per Utente",
+			"usernames": "Username",
+			"blacklist": "Blacklist",
+			"domains": "Domini",
+			"SSL": "SSL",
+			"emails": "Email",
+			"whitelist": "Whitelist",
+			"add-whitelist": "Aggiungi a Whitelist",
+			"add-blacklist": "Aggiungi a Blacklist"
+		},
+		"placeholders": {
+			"vt-api": "Inserisci la tua chiave API VT...",
+			"smtp-pass": "Inserisci la password SMTP...",
+			"smtp-host": "Inserisci l'host SMTP...",
+			"smtp-from": "Inserisci il mittente SMTP...",
+			"smtp-user": "Inserisci l'username SMTP...",
+			"smtp-port": "Inserisci la porta SMTP...",
+			"filter-watchlist": "Filtra le entità in questa lista..."
+		},
+		"helpers": {
+			"vt-api": "Inserisci la tua chiave API. Registrati sul sito ufficiale per ottenerne una.",
+			"smtp": "Configura il tuo SMTP per inviare email dalla piattaforma.",
+			"smtp-ssl": "Abilita se il tuo server SMTP usa una connessione SSL sicura.",
+			"rpd": "Richieste al Giorno",
+			"rpm": "Richieste al Minuto",
+			"spu": "URL per Utente",
+			"watchlists": "Configura le tue liste di monitoraggio per la sicurezza della tua app.",
+			"add-blacklist": "Aggiungi alla blacklist",
+			"add-whitelist": "Aggiungi alla whitelist"
+		}
+	},
+	"appname": "Snapp",
+	"date-picker": {
+		"labels": {
+			"presets": "Predefiniti",
+			"select": "Seleziona Periodo"
+		},
+		"values": {
+			"last-week": "Ultimi 7 giorni",
+			"last-2week": "Ultimi 14 giorni",
+			"last-month": "Ultimi 30 giorni",
+			"last-6month": "Ultimi 6 mesi",
+			"last-year": "Ultimo anno"
+		}
+	},
+	"errors": {
+		"snapps": {
+			"unallowed-not-https": "L'URL originale deve essere HTTPS sicuro.",
+			"unallowed-not-group": "L'amministratore ha impostato l'uso della piattaforma esclusivamente attraverso l'uso dei Gruppi. Seleziona almeno un gruppo per continuare.",
+			"original-url-missing": "È richiesto un URL originale per il redirect.",
+			"original-url-blacklisted": "Questo URL è presente in blacklist o segnalato da VirusTotal.",
+			"not-found": "URL non trovato.",
+			"disabled": "Questo URL potrebbe essere stato eliminato o disabilitato dall'utente oppure aver superato il limite. Se pensi sia un errore, contatta l'amministratore."
+		},
+		"auth": {
+			"disabled-signups": "Le registrazioni sono disabilitate. Se pensi sia un errore, contatta l'amministratore.",
+			"disabled-auth-email-and-password": "L'autenticazione con email e password è disattivata",
+			"user-not-found": "Utente non trovato.",
+			"wrong-credentials": "Credenziali errate",
+			"too-many-requests-mfa": "Troppe richieste. Riprova tra {TIME} minuti.",
+			"invaild-otp": "Il codice OTP inserito non è valido",
+			"email-invalid": "Inserisci un'email valida.",
+			"email-registered": "Questa email è già associata a un account. Prova ad accedere o a recuperare la password.",
+			"password-invalid": "La password non è sufficientemente sicura. Riprova.",
+			"password-unmatch": "La password e la conferma non corrispondono.",
+			"username-invalid": "Username non valido. Deve contenere almeno 3 caratteri.",
+			"user-already-exists": "Username già in uso. Prova un altro.",
+			"reset-token-expired": "Il token per il reset è scaduto.",
+			"blacklisted": "Questa email non è autorizzata sulla piattaforma, prova a contattare l'amministratore della piattaforma"
+		},
+		"generic": "Errore non riconosciuto. Riprova più tardi.",
+		"oidc-client-unavailable": "Errore con {provider}: questo provider non è disponibile in questo momento.",
+		"unauthorized": "Non autorizzato"
+	},
+	"globals": {
+		"cancel": "Annulla",
+		"confirm": "Conferma",
+		"count": "Quantità",
+		"download": "Download",
+		"close": "Chiudi",
+		"copy": "Copia",
+		"disabled": "Disabilitato",
+		"deleted": "Eliminato",
+		"continue": "Continua",
+		"qrcode": "QR Code",
+		"rearrange": "Riordina",
+		"show": "Mostra",
+		"remove-filters": "Rimuovi Filtri",
+		"delete": "Elimina",
+		"sure-ask": "Sei sicuro?",
+		"total": "Totale",
+		"save": "Salva",
+		"saved": "Informazioni salvate.",
+		"start": "Inizio",
+		"end": "Fine",
+		"loading": "Caricamento in corso...",
+		"advanced": "Avanzate",
+		"active": "Attivo",
+		"refresh": "Aggiorna"
+	},
+	"homepage": {
+		"feedback": "La tua opinione è importante",
+		"intro": "Una soluzione <em>open-source e self-hosted</em> per gestire e archiviare i tuoi URL",
+		"hero": {
+			"headline": "Gestione URL semplificata",
+			"subheadline": "Potenzia la tua presenza online con un URL shortener self-hosted e sicuro."
+		},
+		"getting-started": {
+			"label": "Avvia",
+			"claim": "Snapp è una piattaforma open-source installabile in autonomia",
+			"docker": {
+				"label": "Utilizzo del container Docker",
+				"helper": "Utilizza questo docker-compose.yml per avviare un'istanza di Snapp con configurazioni avanzate."
+			}
+		},
+		"features": {
+			"label": "Funzionalità",
+			"umami": {
+				"label": "Integrazione con Umami",
+				"description": "Integra la tua istanza con <a href={url} class=\"link\">Umami Analytics</a>, sia self-hosted che cloud, per metriche avanzate sui tuoi URL."
+			},
+			"why": {
+				"labels": {
+					"ease": "Facilità d'uso",
+					"why": "Perché scegliere Snapp?",
+					"secure": "Sicurezza",
+					"analytics": "Analisi"
+				},
+				"helpers": {
+					"why": "Strumenti potenti e intuitivi per gestire i tuoi link.",
+					"ease": "Interfaccia user-friendly per una rapida configurazione.",
+					"secure": "Protezione avanzata per i tuoi link.",
+					"analytics": "Metriche estese e personalizzabili."
+				},
+				"full-list": "Visualizza l'elenco completo delle funzionalità su Github"
+			}
+		},
+		"stack": "Lo Stack Tecnologico"
+	},
+	"menu": {
+		"metrics": "Metriche",
+		"settings": "Impostazioni",
+		"users": "Utenti",
+		"tags": "Tag",
+		"groups": "Gruppi",
+		"home": "Home",
+		"dashboard": "Dashboard"
+	},
+	"metrics": {
+		"labels": {
+			"top-urls": "Top 10 URL più visitati",
+			"os-distribution": "Distribuzione Sistemi Operativi",
+			"country-distribution": "Distribuzione Geografica",
+			"browser-distribution": "Distribuzione Browser"
+		},
+		"fields": {
+			"os": "Sistema Operativo",
+			"country": "Nazione",
+			"city": "Città",
+			"region": "Regione",
+			"browser": "Browser"
+		}
+	},
+	"migrations": {
+		"label": "Migrazione",
+		"import": "Importa",
+		"export": "Esporta",
+		"helper": "Importa ed esporta i tuoi URL dalla piattaforma.",
+		"set-fields": {
+			"label": "Seleziona campi",
+			"helper": "Mappa i campi del file importato con quelli richiesti dalla piattaforma per il trasferimento dei URL."
+		},
+		"invalid-file": "Il file deve essere un CSV o JSON valido per l'importazione.",
+		"import-helper": "Usa questo strumento per importare URL da altre piattaforme. Carica un file JSON o CSV esportato dalla tua piattaforma preferita e mappa i campi necessari per un servizio ottimale.",
+		"upload": "Carica file",
+		"labels": {
+			"check-fields": "Verifica campi"
+		},
+		"helpers": {
+			"found": "Trovati: [ {count} ] URL",
+			"required": "I campi evidenziati sono obbligatori",
+			"user-overwrite": "Assegna tutti gli URL a un singolo utente"
+		},
+		"exporting": "Esportazione in corso, riprova più tardi",
+		"available-for-10-minutes": "Il file sarà disponibile per 10 minuti dalla creazione",
+		"select": {
+			"field": "Importati [ {count} ]",
+			"user": "Seleziona Utente"
+		}
+	},
+	"settings": {
+		"label": {
+			"language": "Lingua",
+			"theme": "Tema",
+			"theme-dark": "Modalità Scura",
+			"theme-light": "Modalità Chiara",
+			"theme-system": "Tema di sistema",
+			"enable-limits": "Abilita Limiti",
+			"enable-signup": "Abilita Registrazioni",
+			"disable-homepage": "Disabilita Homepage",
+			"allow-http": "Permetti HTTP non sicuro",
+			"custom-home-redirect": "Reindirizzamento Homepage"
+		},
+		"helpers": {
+			"signups": "Abilita le registrazioni dal frontend.",
+			"homepage": "Reindirizza gli utenti al login o alla dashboard.",
+			"limits": "Limitazioni delle API richieste dalla community.",
+			"http": "Permetti URL in HTTP anziché HTTPS."
+		}
+	},
+	"snapps": {
+		"fields": {
+			"hit": "Visite",
+			"notes": "Note",
+			"status": "Stato",
+			"original-url": "URL Originale",
+			"shortcode": "Codice Short",
+			"secret": "Segreto",
+			"used": "Utilizzi",
+			"max-usages": "Limite Utilizzi",
+			"created": "Creato",
+			"expiration": "Scadenza",
+			"has-secret": "Proteggi con segreto",
+			"has-expiration": "Imposta scadenza"
+		},
+		"helpers": {
+			"not-found": "URL non trovato",
+			"secret": "Questo URL è protetto da un segreto",
+			"copied-to-clipboard": "Copiato negli appunti",
+			"disable-text-1": "Metti in pausa questo URL. Le metriche e il codice short saranno mantenuti. L'utente verrà notificato che l'URL non è disponibile.",
+			"not-secret": "URL pubblico",
+			"not-max-usages": "Nessun limite",
+			"original-url": "Inserisci un URL valido a partire da <code>https://</code>",
+			"shortcode": "Generato automaticamente se non specificato",
+			"has-secret": "Imposta un segreto per proteggere l'URL da accessi non autorizzati",
+			"expiration": "Definisci una data di scadenza per disabilitare automaticamente l'URL",
+			"max-usages": "Imposta un numero massimo di utilizzi. Una volta raggiunto, l'URL verrà disabilitato",
+			"previous-expiration": "L'URL ha già una scadenza impostata: scade {relativeTime}",
+			"previous-secret": "L'URL è già protetto da un segreto",
+			"provide-secret": "Inserisci il segreto per procedere",
+			"utm-global-params": "Questi parametri verranno salvati e saranno disponibili nell’app ogni volta che modifichi o aggiungi un URL al database, garantendo un tracciamento coerente delle campagne",
+			"utm-params": "Configura parametri riutilizzabili, come i tag UTM, per aggiungerli automaticamente ai tuoi URL e garantire analisi più precise."
+		},
+		"label": "Elenco URL",
+		"labels": {
+			"create": "Crea URL",
+			"open-link": "Apri URL (nuova finestra)",
+			"details": "Dettagli URL",
+			"utm-params": "Parametri UTM",
+			"edit": "Modifica",
+			"columns": "Colonne",
+			"utm": {
+				"key": "Chiave",
+				"value": "Valore",
+				"name": "Nome"
+			}
+		},
+		"placeholders": {
+			"search": "Cerca URL",
+			"original-url": "Incolla il tuo URL originale",
+			"shortcode": "Inserisci un codice short personalizzato",
+			"secret": "Inserisci un segreto per proteggere l'URL"
+		},
+		"actions": {
+			"confirm-delete": "Questa operazione eliminerà l'URL in modo permanente"
+		},
+		"time": {
+			"seconds": "Secondi",
+			"minutes": "Minuti",
+			"hours": "Ore",
+			"days": "Giorni",
+			"weeks": "Settimane",
+			"months": "Mesi",
+			"years": "Anni"
+		}
+	},
+	"tags": {
+		"labels": {
+			"create": "Crea Tag",
+			"name": "Nome del Tag",
+			"slug": "Slug",
+			"search": "Cerca per slug"
+		},
+		"placeholders": {
+			"search": "Cerca per nome del tag"
+		},
+		"helpers": {
+			"confirm-delete": "Eliminando il tag, verranno rimosse anche tutte le associazioni. Gli URL rimarranno invariati."
+		}
+	},
+	"tokens": {
+		"label": "Token API REST",
+		"not-allowed-to-copy": "La clipboard richiede una connessione HTTPS sicura.",
+		"helper": "Usa questo token nell'intestazione Authorization per autenticare le chiamate API. I token sono univoci per ogni utente e riflettono i ruoli nel database.",
+		"fields": {
+			"key": "Token",
+			"created": "Creato",
+			"jwt-ttl": "Scadenza"
+		},
+		"units": {
+			"minutes": "Minuti",
+			"hours": "Ore",
+			"days": "Giorni",
+			"months": "Mesi"
+		},
+		"placeholder": "Il tuo token API apparirà qui...",
+		"copied": "Token copiato negli appunti.",
+		"revoke": "Revoca Token",
+		"generate": "Genera Token",
+		"api-docs": "Consulta la <a href=\"{url}\" class=\"link\">documentazione API</a> completa per dettagli su utilizzo e implementazione."
+	},
+	"users": {
+		"labels": {
+			"mfa": "Autenticazione a più fattori",
+			"profile": "Profilo Utente",
+			"create": "Invita Utente",
+			"list": "Elenco Utenti Registrati"
+		},
+		"auth": {
+			"helpers": {
+				"recover-password": "Invierà un'email di reset per la password.",
+				"send-email": "Invia email",
+				"reset-mfa-for-user": "Questo disassocerà l'autenticatore attuale dal profilo. Verrà richiesto un nuovo QR code.",
+				"set-new-authenticator": "Imposta un nuovo autenticatore per questo account.",
+				"only-once-mfa": "Verrà richiesta una sola volta. Salva l'immagine per riconnettere il tuo account all'autenticatore.",
+				"verify-email": "Verifica il tuo indirizzo email per continuare a usare la piattaforma. È utilizzato anche per il reset della password.",
+				"forgot-password": "Inserisci la tua email per avviare il recupero della password.",
+				"mfa": "Abilita l'autenticazione a due fattori con OTP basato sul tempo (TOTP). Gli utenti configureranno un autenticatore a loro scelta per accedere al proprio account.",
+				"mfa-single": "Abilita l'autenticazione a due fattori (TOTP).",
+				"reset-mfa": "Questo disassocerà il tuo account dall'autenticatore attuale. Ti verrà richiesto un nuovo QR code.",
+				"set-new-password": "Imposta una nuova password per il tuo account.",
+				"confirm-delete": "Cancellando questo utente rimuoverai tutti i suoi snapp e relative analitiche, vuoi davvero continuare?"
+			},
+			"reset-mfa": "Reimposta MFA",
+			"resend-verify-email": "Reinvia email di verifica",
+			"post-email-message": "Abbiamo inviato un'email all'indirizzo fornito.",
+			"go-to-signin": "Hai già un account? Vai alla <a class=\"link\" href=\"{url}\">pagina di login</a>.",
+			"go-to-signup": "Non hai un account? Registrati alla <a class=\"link\" href=\"{url}\">pagina di registrazione</a>.",
+			"otp": "OTP",
+			"recover-password": "Recupera password",
+			"sign-in": "Accedi",
+			"sign-out": "Logout",
+			"sign-up": "Registrati",
+			"forgot-password": "Hai dimenticato la password?"
+		},
+		"fields": {
+			"role": "Ruolo",
+			"created": "Registrato",
+			"updated": "Ultimo accesso",
+			"username": "Username",
+			"email": "Email",
+			"password": "Password",
+			"confirm-password": "Conferma Password"
+		},
+		"roles": {
+			"user": "Utente",
+			"admin": "Admin",
+			"root": "Root"
+		},
+		"helpers": {
+			"admin": "Seleziona il livello di autorizzazione per l'utente.",
+			"invitation": "L'utente riceverà un'email di invito per impostare la password.",
+			"password": "La password deve contenere almeno 8 caratteri, una lettera maiuscola, una minuscola, un numero e un simbolo."
+		},
+		"groups": {
+			"labels": {
+				"create": "Crea Gruppo",
+				"manage": "Gestione",
+				"name": "Nome",
+				"urls": "URL",
+				"members": "Membri",
+				"placeholder": "Cerca gruppo...",
+				"confirm-delete": "Questa azione eliminerà il gruppo, ma gli URL e gli utenti rimarranno invariati.",
+				"member": "Membro",
+				"single": "Gruppo"
+			},
+			"label": "Gruppi",
+			"helpers": {
+				"confirm-delete": "Eliminando il gruppo, gli URL e gli utenti non verranno rimossi.",
+				"in-snapp": "Seleziona un gruppo per rendere visibile questo URL."
+			}
+		},
+		"placeholders": {
+			"username": "Inserisci il tuo username...",
+			"email": "Inserisci la tua email...",
+			"password": "Inserisci la tua password...",
+			"search": "Cerca per username o email..."
+		}
+	}
+}
